@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Temporary files
+temp_image_*.jpg
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+archive/
+best_checkpoint.h5
+accuracy_results.csv
+
+# Machine Learning Models
+SkinTypeClassification/app/models/*.h5
+# Ignore trained ML models
+
+SkinTypeClassification/app/models/*.h5
